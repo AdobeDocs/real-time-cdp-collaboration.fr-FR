@@ -2,9 +2,9 @@
 user-guide-title: Collaboration Real-Time CDP
 breadcrumb-title: Collaboration Real-Time CDP
 user-guide-description: Adobe Real-Time CDP Collaboration met à disposition un partage de données et une collaboration transparents et sécurisés entre les annonceurs et les éditeurs, ce qui permet l’obtention d’informations en temps réel sur les audiences et la mise en place de stratégies marketing personnalisées.
-source-git-commit: 5ad6bc22bc2070de9adc9ce6256113aaeeac8fce
+source-git-commit: 7868742d243ee31b58eb27020881159c94e96661
 workflow-type: tm+mt
-source-wordcount: '283'
+source-wordcount: '284'
 ht-degree: 32%
 ---
 
@@ -78,6 +78,7 @@ ht-degree: 32%
   * [Vue d’ensemble](/help/guide/permissions/overview.md)
   * [Gérer l’accès utilisateur](./permissions/manage-user-access.md)
   * [Gérer les rôles](./permissions/manage-roles.md)
+  * {hide-from-toc}[Configurer l&#39;accès aux rôles basé sur les comptes](./permissions/account-based-role-access.md)
 * Référence {#reference}
   * [Questions courantes et conseils de dépannage](./faqs/common-questions.md)
   * {hide-from-toc}[Glossaire](./glossary.md)

@@ -29,7 +29,7 @@ Identifiez un compte Collaboration existant au sein de votre organisation à uti
 
 ## Créer un compte enfant {#create-a-child-account}
 
-Ouvrez le workflow de configuration du compte [](/help/guide/setup/onboard-account.md#set-up-account). Dans **[!UICONTROL Détails]**, saisissez un **[!UICONTROL nom de compte]** et sélectionnez le **[!UICONTROL rôle]** et le **[!UICONTROL secteur]**.
+Ouvrez le workflow de configuration du compte [&#128279;](/help/guide/setup/onboard-account.md#set-up-account). Dans **[!UICONTROL Détails]**, saisissez un **[!UICONTROL nom de compte]** et sélectionnez le **[!UICONTROL rôle]** et le **[!UICONTROL secteur]**.
 
 Sélectionnez ensuite le compte que vous avez identifié dans **[!UICONTROL Compte parent]**.
 
